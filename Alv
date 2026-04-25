@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ALV Pulizie Milano | Impresa di Pulizie Professionale</title>
+<meta name="description" content="ALV Pulizie Milano - Pulizie professionali per case, uffici, condomini e post ristrutturazione. Preventivi gratuiti su WhatsApp.">
+<style>
+body{font-family:Arial;margin:0;background:#f4f6f8;color:#333;line-height:1.6}
+header{background:#0a6cff;color:white;padding:60px 20px;text-align:center}
+section{padding:50px 20px;max-width:900px;margin:auto}
+h2{color:#0a6cff}
+ul{padding-left:20px}
+.btn{
+display:inline-block;
+padding:15px 28px;
+background:#25D366;
+color:white;
+text-decoration:none;
+border-radius:6px;
+font-size:18px;
+margin-top:20px
+}
+.features{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+footer{background:#222;color:white;text-align:center;padding:25px;margin-top:40px}
+@media(max-width:700px){
+.features{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>ALV Pulizie Milano</h1>
+<p>Impresa di pulizie professionale per privati e aziende</p>
+<a class="btn" href="https://wa.me/393757731777">Scrivici su WhatsApp</a>
+</header>
+
+<section>
+<h2>I nostri servizi</h2>
+<div class="features">
+<ul>
+<li>Pulizie appartamenti e ville</li>
+<li>Pulizie uffici e negozi</li>
+<li>Pulizie condomini</li>
+<li>Pulizie post ristrutturazione</li>
+<li>Sanificazioni ambienti</li>
+</ul>
+<ul>
+<li>Pulizie vetri e vetrate</li>
+<li>Pulizie scale condominiali</li>
+<li>Pulizie profonde cucine e bagni</li>
+<li>Interventi urgenti</li>
+<li>Preventivi gratuiti in giornata</li>
+</ul>
+</div>
+</section>
+
+<section>
+<h2>Dove operiamo</h2>
+<p>Lavoriamo in tutta Milano e provincia, con interventi rapidi e puntuali.</p>
+<a class="btn" href="https://wa.me/393757731777">Richiedi un preventivo ora</a>
+</section>
+
+<section>
+<h2>Perché scegliere ALV Pulizie</h2>
+<p>Affidabilità, precisione e risultati visibili fin dal primo intervento. Utilizziamo prodotti professionali e garantiamo la massima cura degli ambienti.</p>
+</section>
+
+<footer>
+<p>© 2026 ALV Pulizie Milano – Tel: +39 375 773 1777</p>
+</footer>
+
+</body>
+</html>
